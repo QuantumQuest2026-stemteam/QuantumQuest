@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071f36" />
+  <meta name="description" content="Quantum Quest AI — an interactive water education and conservation platform." />
+  <title>Quantum Quest AI | Protect Every Drop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Quantum Quest AI home">
+      <span class="logo-wrap">
+        <svg class="team-logo" viewBox="0 0 64 64" role="img" aria-label="Quantum Quest team logo">
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5ce1d2"/><stop offset="1" stop-color="#4c9eff"/></linearGradient>
+          </defs>
+          <path d="M32 4C24 17 12 29 12 40a20 20 0 0 0 40 0C52 29 40 17 32 4Z" fill="url(#logoGrad)" opacity=".98"/>
+          <path d="M20 40c5 4 12 4 18 0 4-3 8-3 12-1" fill="none" stroke="#082c48" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="5" fill="#e9fffb"/>
+          <path d="M32 13v8M18 26l6 4M46 26l-6 4" stroke="#e9fffb" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+        </svg>
+      </span>
+      <span class="brand-copy"><strong>QUANTUM QUEST <em>AI</em></strong><small>WATER • KNOWLEDGE • FUTURE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#discover">Discover</a><a href="#threats">Water threats</a><a href="#conserve">Save water</a><a href="#lab">Water lab</a><a href="#quiz">Quiz</a>
+    </nav>
+    <a class="header-cta" href="#conserve">Make an impact <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> A smarter way to understand water</div>
+        <h1>Every drop has a story.<br><span>Be part of its future.</span></h1>
+        <p class="hero-intro">Explore the science of water, uncover what puts it at risk, and discover simple actions that can protect this essential resource.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#discover">Start exploring <span>→</span></a>
+          <a class="button button-quiet" href="#lab"><span class="play-icon">▶</span> Try the water lab</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>Q</span><span>Q</span><span>AI</span></div>
+          <p><strong>Curiosity meets action.</strong><br><small>Created by Team Quantum Quest</small></p>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="planet-glow"></div>
+        <div class="water-orb">
+          <svg viewBox="0 0 380 380" aria-label="Illustration of a water droplet and planet" role="img">
+            <defs>
+              <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7fff0"/><stop offset=".45" stop-color="#36c7d6"/><stop offset="1" stop-color="#3479df"/></linearGradient>
+              <clipPath id="clipOrb"><circle cx="190" cy="190" r="142"/></clipPath>
+            </defs>
+            <circle cx="190" cy="190" r="148" fill="url(#orb)" opacity=".18"/>
+            <circle cx="190" cy="190" r="133" fill="url(#orb)"/>
+            <g clip-path="url(#clipOrb)" fill="#0a6e8a" opacity=".48">
+              <path d="M65 133c38-30 48-15 69-35 19-18 47-14 52 8 5 21-22 29-19 48 4 21 30 25 21 45-8 18-35 7-48 25-13 18-3 45-24 52-20 7-31-13-50-7l-25 11-18-67Z"/>
+              <path d="M235 63c22 10 20 29 42 34 19 4 38-4 49 14 11 19-10 29-5 49 5 18 32 23 30 45-3 26-29 24-38 43-9 19 2 39-17 54-20 16-37-2-56 7-18 8-22 31-44 31l-20-12 15-43c10-24 31-28 28-50-3-20-26-29-17-49 8-18 30-13 40-29 10-17-2-36 10-51Z"/>
+            </g>
+            <path d="M113 221c37 25 85 30 131 10 18-8 33-18 48-32" fill="none" stroke="#d9fff7" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+            <path d="M135 253c35 17 77 19 114 5" fill="none" stroke="#d9fff7" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+            <path d="M190 68c-24 36-54 68-54 99a54 54 0 0 0 108 0c0-31-30-63-54-99Z" fill="#effffb" opacity=".92" transform="translate(72 0) scale(.62) translate(0 83)"/>
+          </svg>
+        </div>
+        <div class="float-card card-top"><span class="mini-icon">✦</span><span><b>Protect our blue planet</b><small>One thoughtful choice at a time</small></span></div>
+        <div class="float-card card-bottom"><span class="drop-mini">◈</span><span><b>Water is life</b><small>Make every drop count</small></span></div>
+        <div class="sparkle sparkle-one">✧</div><div class="sparkle sparkle-two">✦</div>
+      </div>
+      <div class="hero-bottom-note"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>71%</strong><span>of Earth's surface is covered by water</span></div>
+      <div><strong>~2.5%</strong><span>of Earth's water is freshwater</span></div>
+      <div><strong>Every drop</strong><span>is worth understanding and protecting</span></div>
+    </section>
+
+    <section class="section-shell section-pad" id="discover">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 — THE BIG PICTURE</div><h2>Get to know <span>water.</span></h2></div>
+        <p>Water connects every living thing. Learn how it moves through our world and why protecting it matters.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-dark">
+          <div class="feature-number">01 / SCIENCE</div><div class="feature-icon">◌</div>
+          <h3>The water cycle</h3><p>Discover how evaporation, condensation and precipitation keep water moving around our planet.</p>
+          <a href="#water-cycle" class="text-link">Explore the cycle <span>↗</span></a>
+          <div class="cycle-art"><span>☀</span><span>☁</span><span>↗</span><span>〰</span></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-number">02 / KNOWLEDGE</div><div class="feature-icon pale">◉</div>
+          <h3>Freshwater vs. saltwater</h3><p>Most of Earth's water is salty. Only a small share is freshwater, and much of it is locked in ice or underground.</p>
+          <a href="#water-facts" class="text-link">Understand the difference <span>↗</span></a>
+          <div class="water-bars"><span style="height:92%"></span><span style="height:8%"></span><span style="height:2%"></span></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-number">03 / EVERYDAY LIFE</div><div class="feature-icon pale">⌁</div>
+          <h3>Where water goes</h3><p>Follow water from rivers and reservoirs to treatment plants, homes, farms and businesses.</p>
+          <a href="#threats" class="text-link">Follow the journey <span>↗</span></a>
+          <div class="journey-line"><i></i><i></i><i></i><i></i></div>
+        </article>
+      </div>
+      <div class="learning-panel" id="water-cycle">
+        <div class="learning-copy"><div class="eyebrow">A NEVER-ENDING JOURNEY</div><h3>The water cycle,<br><span>in four steps.</span></h3><p>Water changes form and travels between Earth's surface and atmosphere. The same water keeps cycling through the system.</p></div>
+        <div class="cycle-steps">
+          <div><b>01</b><span class="step-symbol">☀</span><strong>Evaporation</strong><small>Sunlight warms water, turning some of it into vapour.</small></div>
+          <div><b>02</b><span class="step-symbol">☁</span><strong>Condensation</strong><small>Water vapour cools and forms tiny droplets in clouds.</small></div>
+          <div><b>03</b><span class="step-symbol">↘</span><strong>Precipitation</strong><small>Water falls as rain, snow, sleet or hail.</small></div>
+          <div><b>04</b><span class="step-symbol">〰</span><strong>Collection</strong><small>Water gathers in rivers, lakes, oceans and underground.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="threat-section section-pad" id="threats">
+      <div class="section-shell">
+        <div class="section-heading light-heading">
+          <div><div class="eyebrow">02 — WHAT PUTS WATER AT RISK?</div><h2>Know the threats.<br><span>Change the outcome.</span></h2></div>
+          <p>Water can be polluted or wasted in many ways. Understanding the source is the first step toward preventing harm.</p>
+        </div>
+        <div class="threat-grid">
+          <article class="threat-card"><div class="threat-visual pollution">〰</div><div class="threat-content"><span class="tag">POLLUTION</span><h3>Industrial discharge</h3><p>Some industrial wastewater contains chemicals or metals. Without proper treatment, it can contaminate waterways.</p></div></article>
+          <article class="threat-card"><div class="threat-visual sewage">⌁</div><div class="threat-content"><span class="tag">POLLUTION</span><h3>Untreated sewage</h3><p>Sewage can carry disease-causing microorganisms and excess nutrients into rivers and lakes.</p></div></article>
+          <article class="threat-card"><div class="threat-visual plastic">◇</div><div class="threat-content"><span class="tag">POLLUTION</span><h3>Plastic and litter</h3><p>Plastic waste harms aquatic life, breaks into smaller pieces and can persist in the environment.</p></div></article>
+          <article class="threat-card"><div class="threat-visual leak">滴</div><div class="threat-content"><span class="tag">WASTAGE</span><h3>Leaks and overuse</h3><p>Dripping taps, long-running hoses and inefficient systems waste treated water every day.</p></div></article>
+        </div>
+        <div class="notice-row"><span>!</span><p><strong>Remember:</strong> Pollution and wastage are different problems. Pollution makes water quality worse; wastage uses water inefficiently. Both put pressure on water resources.</p></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-pad" id="water-facts">
+      <div class="section-heading">
+        <div><div class="eyebrow">03 — WATER SAFETY</div><h2>Clear doesn't always<br><span>mean safe.</span></h2></div>
+        <p>Water safety depends on what is in the water—not just how it looks. Some hazards cannot be seen, smelled or tasted.</p>
+      </div>
+      <div class="safety-layout">
+        <div class="safety-visual">
+          <div class="glass glass-clean"><div class="water-fill"></div><span>LOOKS CLEAR</span></div>
+          <div class="glass glass-cloudy"><div class="water-fill"></div><span>LOOKS CLOUDY</span></div>
+          <div class="visual-caption">Appearance alone cannot confirm drinking-water safety.</div>
+        </div>
+        <div class="safety-info">
+          <div class="safety-item"><span class="safety-dot aqua"></span><div><h3>Microbiological hazards</h3><p>Bacteria, viruses and parasites can cause illness. Testing and appropriate disinfection are important.</p></div></div>
+          <div class="safety-item"><span class="safety-dot orange"></span><div><h3>Chemical contaminants</h3><p>Some chemicals and metals can be harmful even when water looks perfectly clear.</p></div></div>
+          <div class="safety-item"><span class="safety-dot purple"></span><div><h3>Physical indicators</h3><p>Turbidity describes cloudiness. pH describes acidity or alkalinity. Neither alone proves water is safe.</p></div></div>
+          <div class="safety-warning"><strong>When in doubt, don't guess.</strong> Follow local public-health advice and use a properly tested and treated water source. Boiling can kill many germs, but it does not remove most chemical contaminants.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="conserve-section section-pad" id="conserve">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div><div class="eyebrow">04 — SMALL ACTIONS, BIG IMPACT</div><h2>Make every drop <span>count.</span></h2></div>
+          <p>Conservation isn't about one huge action. It's about better everyday habits, smarter systems and less waste.</p>
+        </div>
+        <div class="tips-grid">
+          <div class="tip-card"><span>🚿</span><h3>Shorten showers</h3><p>Try reducing shower time and turn the water off while soaping up.</p></div>
+          <div class="tip-card"><span>🔧</span><h3>Fix leaks</h3><p>Repair dripping taps and running toilets instead of letting water go to waste.</p></div>
+          <div class="tip-card"><span>🪴</span><h3>Water plants wisely</h3><p>Water when evaporation is lower and choose plants suited to your climate.</p></div>
+          <div class="tip-card"><span>🧺</span><h3>Run full loads</h3><p>Use washing machines and dishwashers efficiently, following their instructions.</p></div>
+        </div>
+        <div class="calculator-panel">
+          <div class="calculator-copy"><div class="eyebrow">YOUR PERSONAL WATER ACTION</div><h3>What could you<br><span>save each week?</span></h3><p>Try this simple estimate. Adjust the habits to see how small changes can add up.</p><div class="estimate-note">Illustrative estimates only. Actual savings depend on fixtures, habits and local conditions.</div></div>
+          <div class="calculator-controls">
+            <label for="shower">Minutes reduced from your daily shower <output id="showerValue">2 min</output></label>
+            <input id="shower" type="range" min="0" max="10" value="2" />
+            <label for="tap">Minutes you avoid running a tap each day <output id="tapValue">3 min</output></label>
+            <input id="tap" type="range" min="0" max="10" value="3" />
+            <div class="savings-result"><span>Estimated water saved per week</span><strong id="savings">175 L</strong><small>Using illustrative flow rates of 9 L/min for a shower and 6 L/min for a tap.</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab-section section-pad" id="lab">
+      <div class="section-shell">
+        <div class="section-heading light-heading">
+          <div><div class="eyebrow">05 — EXPLORE THE SCIENCE</div><h2>Step into the<br><span>Quantum Water Lab.</span></h2></div>
+          <p>Experiment with sample measurements and learn what common water-quality indicators can—and cannot—tell us.</p>
+        </div>
+        <div class="lab-panel">
+          <div class="lab-controls">
+            <div class="lab-topline"><span class="lab-status"><i></i> INTERACTIVE LEARNING TOOL</span><span class="lab-id">QQAI / LAB-01</span></div>
+            <h3>Explore a water sample</h3>
+            <p>Adjust the sample values, then view an educational interpretation of each indicator.</p>
+            <div class="field-group"><label for="ph">pH level <strong id="phValue">7.0</strong></label><input type="range" id="ph" min="0" max="14" step=".1" value="7"><div class="range-ends"><span>0 · Acidic</span><span>7 · Neutral</span><span>14 · Alkaline</span></div></div>
+            <div class="field-group"><label for="turbidity">Turbidity <strong id="turbidityValue">1.0 NTU</strong></label><input type="range" id="turbidity" min="0" max="20" step=".1" value="1"><div class="range-ends"><span>Clearer</span><span></span><span>More cloudy</span></div></div>
+            <div class="field-group"><label for="tds">Total dissolved solids <strong id="tdsValue">250 mg/L</strong></label><input type="range" id="tds" min="0" max="1500" step="10" value="250"><div class="range-ends"><span>0</span><span></span><span>1500 mg/L</span></div></div>
+            <button class="button button-primary analyze-button" id="analyzeBtn">Interpret this sample <span>→</span></button>
+          </div>
+          <div class="lab-result" aria-live="polite">
+            <div class="result-header"><span>YOUR SAMPLE REPORT</span><span class="report-mark">✦</span></div>
+            <div class="result-state" id="resultState"><span class="result-icon">◉</span><div><strong>Ready to explore</strong><small>Adjust the measurements and select interpret.</small></div></div>
+            <div class="result-details" id="resultDetails"><p>You'll see an explanation of the selected indicators here.</p></div>
+            <div class="lab-disclaimer">Educational demonstration only. This tool does not test water, detect pathogens or chemicals, or determine whether water is safe to drink. Real safety requires appropriate laboratory testing against local standards.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section section-pad" id="quiz">
+      <div class="section-shell quiz-layout">
+        <div><div class="eyebrow">06 — CHECK WHAT YOU KNOW</div><h2>Curiosity is the<br><span>first step to change.</span></h2><p>Take a quick challenge and see how much you've learned about water.</p><div class="quiz-decoration">?</div></div>
+        <div class="quiz-card">
+          <div class="quiz-meta"><span>WATER WISDOM QUIZ</span><span id="quizProgress">QUESTION 1 / 4</span></div>
+          <div class="progress-track"><span id="quizProgressBar"></span></div>
+          <h3 id="questionText">Can water that looks clear still contain harmful germs?</h3>
+          <div class="answer-list" id="answerList"></div>
+          <div class="quiz-footer"><span id="quizFeedback">Choose an answer to continue.</span><button class="button button-primary" id="nextQuestion" disabled>Next question →</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="cta-watermark">QQ</div><div class="eyebrow">THE FUTURE IS IN OUR HANDS</div>
+      <h2>Protect water.<br><span>Protect possibility.</span></h2>
+      <p>Knowledge can change habits. Habits can protect resources. Start with one drop, one choice, one action.</p>
+      <a href="#home" class="button button-light">Back to the top ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="logo-wrap"><svg class="team-logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C24 17 12 29 12 40a20 20 0 0 0 40 0C52 29 40 17 32 4Z" fill="#51cfcf"/><path d="M20 40c5 4 12 4 18 0 4-3 8-3 12-1" fill="none" stroke="#082c48" stroke-width="3" stroke-linecap="round"/></svg></span><span class="brand-copy"><strong>QUANTUM QUEST <em>AI</em></strong><small>WATER • KNOWLEDGE • FUTURE</small></span></a>
+    <p>Created by Team Quantum Quest · A water education project</p><span class="copyright">© <span id="year"></span> Quantum Quest AI</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
